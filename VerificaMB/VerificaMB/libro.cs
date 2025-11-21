@@ -10,7 +10,7 @@ namespace VerificaMB
     internal class libro
     {
         
-
+        // modifico classe libro 
 
     
         
