@@ -9,5 +9,7 @@ namespace VerificaMB
     internal class biblioteca
     {
         // ho creato la classe biblioteca 
+        // modifico la classe biblioteca 
+        // EEEEEEEEI <---- questa è una biblioteca 
     }
 }
